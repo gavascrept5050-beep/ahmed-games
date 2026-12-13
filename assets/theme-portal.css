@@ -1,0 +1,48 @@
+/* Design tokens for the games portal page (dark neon). */
+:root {
+    --ds-page: #04060d;
+    --ds-ink: #e8f6ff;
+    --ds-ink-2: #9db4d0;
+    --ds-ink-3: #7089a8;
+    --ds-ink-4: #3a4c66;
+    --ds-background-1: #0a1220;
+    --ds-background-2: #0e1830;
+    --ds-background-3: #14213a;
+    --ds-hairline: #16283f;
+    --ds-border: #1e3a5c;
+    --ds-muted: #0b1626;
+    --ds-hover: #142740;
+    --ds-hover-strong: color-mix(in srgb, #4d3533 10%, transparent);
+    --ds-white: #0a1220;
+    --ds-control: #0a1220;
+    --ds-control-compact: #0e1830;
+    --ds-lift: #0e1830;
+    --ds-raised: #0e1830;
+    --ds-primary: #22e1ff;
+    --ds-on-primary: #04121a;
+    --ds-ring: #22e1ff;
+    --ds-scrim: rgba(77, 53, 51, .4);
+    --ds-teal: #22e1ff;
+    --ds-seafoam: #3ff0d8;
+    --ds-mint: #6ef2c0;
+    --ds-olive: #7dff9b;
+    --ds-terracotta: #ff4d9d;
+    --ds-ochre: #ffd166;
+    --ds-orange: #ff9f45;
+    --ds-salmon: #ff7a9c;
+    --ds-red: #ff4d6d;
+    --ds-red-border: #ff4d6d;
+    --ds-blue: #4f8dff;
+    --ds-indigo: #7b61ff;
+    --ds-purple: #b76bff;
+    --ds-success: #3ff0d8;
+    --ds-success-wash: #05252b;
+    --ds-danger: #ff4d6d;
+    --ds-danger-wash: #2a0a1c;
+    --ds-radius: 12px;
+    --ds-font-display: Georgia, "Times New Roman", "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    --ds-font-text: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans Arabic", sans-serif;
+    --ds-shadow-control: 0 1px 2px color-mix(in srgb, #251f21 5%, transparent);
+    --ds-elevation-1: 0 2px 5px rgba(77, 53, 51, .075), 0 9px 10px rgba(77, 53, 51, .064), 0 21px 13px rgba(77, 53, 51, .038), 0 38px 16px rgba(77, 53, 51, .011), 0 59px 16px rgba(77, 53, 51, 0);
+    color-scheme: dark;
+}

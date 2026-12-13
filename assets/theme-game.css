@@ -1,0 +1,48 @@
+/* Design tokens for the Ultimate Football 26 page (light, warm). */
+:root {
+    --ds-page: #fdfcfb;
+    --ds-ink: #4d3533;
+    --ds-ink-2: rgba(77, 53, 51, .7);
+    --ds-ink-3: rgba(77, 53, 51, .5);
+    --ds-ink-4: rgba(77, 53, 51, .2);
+    --ds-background-1: #fff;
+    --ds-background-2: #fdfcfb;
+    --ds-background-3: #dacbc0;
+    --ds-hairline: rgba(77, 53, 51, .1);
+    --ds-border: rgba(77, 53, 51, .2);
+    --ds-muted: #f6f2ef;
+    --ds-hover: rgba(77, 53, 51, .05);
+    --ds-hover-strong: color-mix(in srgb, #4d3533 10%, transparent);
+    --ds-white: #fff;
+    --ds-control: 44px;
+    --ds-control-compact: 32px;
+    --ds-lift: 0 1px 2px rgba(77, 53, 51, .05);
+    --ds-raised: #f6f2ef;
+    --ds-primary: #4d3533;
+    --ds-on-primary: #fdfcfb;
+    --ds-ring: 0 0 0 1px rgba(77, 53, 51, .05);
+    --ds-scrim: rgba(77, 53, 51, .4);
+    --ds-teal: #73a89a;
+    --ds-seafoam: #7f9c7d;
+    --ds-mint: #c0e1dc;
+    --ds-olive: #a8af6d;
+    --ds-terracotta: #c95f5b;
+    --ds-ochre: #d8b76a;
+    --ds-orange: #e36d42;
+    --ds-salmon: #d99091;
+    --ds-red: #ed313e;
+    --ds-red-border: #ed313e;
+    --ds-blue: #5c76ad;
+    --ds-indigo: #706f9c;
+    --ds-purple: #987fa0;
+    --ds-success: #73a89a;
+    --ds-success-wash: rgba(115, 168, 154, .1);
+    --ds-danger: #ed313e;
+    --ds-danger-wash: rgba(237, 49, 62, .1);
+    --ds-radius: 12px;
+    --ds-font-display: Georgia, "Times New Roman", "Noto Naskh Arabic", "Noto Sans Arabic", serif;
+    --ds-font-text: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans Arabic", sans-serif;
+    --ds-shadow-control: 0 1px 2px color-mix(in srgb, #251f21 5%, transparent);
+    --ds-elevation-1: 0 2px 5px rgba(77, 53, 51, .075), 0 9px 10px rgba(77, 53, 51, .064), 0 21px 13px rgba(77, 53, 51, .038), 0 38px 16px rgba(77, 53, 51, .011), 0 59px 16px rgba(77, 53, 51, 0);
+    color-scheme: light;
+}
